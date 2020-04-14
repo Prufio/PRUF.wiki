@@ -39,3 +39,6 @@ The amount of forced modifications is already zero.
 
 **ER:13**
 User type field must be submitted using one of the following integers: 1(HUMAN), 9(ROBOT), 0(UNAUTHORIZED)
+
+**ER:14**
+Insufficient transaction balance. Check costUnit value and try sending a little more. 
