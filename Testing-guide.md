@@ -1,7 +1,7 @@
 # NEW_RECORD
-Creates at IDX: Secret, Description
+Creates at IDX: Secret, Description, AssetClass, sets countDownStart, countDown to countdownStart
 
-Cost = 5 units
+Paid Function
 
 User Only
 
@@ -15,7 +15,7 @@ Sets Registrar and lastRegistrar
 # MOD_STATUS
 Changes STATUS at IDX
 
-Cost = 1 unit
+Paid Function
 
 Robot or User
 
@@ -32,7 +32,7 @@ Updates registrar
 # CHANGE_DESCRIPTION
 Changes DESCRIPTION at IDX
 
-Cost = 1 unit
+Paid Function
 
 Robot or User
 
@@ -47,7 +47,7 @@ Updates registrar
 # ADD_NOTE
 Adds Note at IDX (cannot be altered)
 
-Cost = 5 units
+Paid Function
 
 User only
 
@@ -65,7 +65,7 @@ Updates registrar
 # TRANSFER_ASSET
 Changes REG[IDX] to newREG[IDX]
 
-Cost = 5 units
+Paid Function
 
 Robot or User
 
@@ -84,9 +84,10 @@ _newreg is not the same as _oldreg
 Updates registrar 
 
 # FORCE_MOD_REGISTRANT
-Changes REG[IDX] to newREG[IDX]
+Changes REG[IDX] to newREG[IDX] -- 
+Increments forceModCount up to 255 then stays 255
 
-Cost = 5 units
+Paid Function
 
 User Only 
 
@@ -102,7 +103,7 @@ _newreg is not the same as _oldreg
 
 Updates registrar 
 
-Increments forceModCount up to 255 then stays 255
+
 
 # ADMIN_LOCK
 Changes STATUS[IDX] to 255 (locked)
@@ -113,6 +114,8 @@ REG[IDX] != 0 (Record must exist)
 
 STATUS[IDX] != 255 (record not locked)
 
+Updates registrar 
+
 # ADMIN_UNLOCK
 Changes STATUS[IDX] to 2 (locked)
 
@@ -122,6 +125,7 @@ REG[IDX] != 0 (Record must exist)
 
 STATUS[IDX] == 255 (record locked)
 
+Updates registrar 
 
 # RESET_FORCEMOD_COUNT
 sets forceModCount[IDX] to 0
@@ -134,8 +138,10 @@ STATUS[IDX] != 255 (record not locked)
 
 forceModCount[IDX] != 0 
 
+Updates registrar 
+
 # SET_USERS 
-maps addresses to usertypes
+maps addresses to usertypes and authorized asset class
 
 onlyOwner
 
@@ -180,9 +186,8 @@ Caller must be User, Robot, or owner address
 
 
 # RETRIEVE_RECORD
-Retrieves 6 fields from database[IDX]
-
-Caller must be User, Robot, or owner address
+No access restrictions (public)
+Retrieves all 10 fields from database[IDX]
 
 
 # BALANCE
@@ -194,7 +199,7 @@ Caller must be User, Robot, or owner address
 
 ## ----------------------REGISTRAR TRACKING----------------------
 
-Updating of Registrar
+Updating of Registrar in function lastRegistrar
 
 LAST REGISTRAR           REGISTRAR
 
