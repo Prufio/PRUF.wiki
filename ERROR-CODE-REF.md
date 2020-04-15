@@ -41,4 +41,4 @@ The amount of forced modifications is already zero.
 User type field must be submitted using one of the following integers: 1(HUMAN), 9(ROBOT), 0(UNAUTHORIZED)
 
 **ER:14**
-Insufficient transaction balance. Check costUnit value and try sending a little more. 
+Insufficient transaction balance. Check that your transaction value is equal to or greater than the cost of the method you are trying to call. Also ensure you are calling within the correct assetClass.
