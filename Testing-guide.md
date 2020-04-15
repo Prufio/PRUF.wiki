@@ -195,9 +195,14 @@ Returns any balance in contract for address 'dest'
 
 Caller must be User, Robot, or owner address
 
+# RETRIEVE COST
+Returns costs for any assetClass
+
+Caller must be User, Robot, or owner address
 
 
-## ----------------------REGISTRAR TRACKING----------------------
+
+## -----------------REGISTRAR TRACKING-----------------
 
 Updating of Registrar in function lastRegistrar
 
