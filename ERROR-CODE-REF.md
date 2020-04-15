@@ -14,7 +14,7 @@ No record exists at submitted index in database.
 Record is locked by contract owner. Only resolvable through adminUnlock().
 
 **ER:5**
-Registrant field does not match registrant on record at submitted index. Check spelling.
+Registrant field in transaction does not match registrant at submitted index. Check spelling.
 
 **ER:6**
 Locking of an asset by a user other than contract owner is prohibited. Try a value other than 255.
