@@ -8,7 +8,7 @@ User not authorized for function. Try authorizing the user's address before exec
 User not authorized for functionality in selected asset class. If user is authorized, try interacting with an authorized asset class
 
 **ER:3**
-No record exists at submitted index in database.
+No record exists at submitted index.
 
 **ER:4**
 Record is locked by contract owner. Only resolvable through adminUnlock().
