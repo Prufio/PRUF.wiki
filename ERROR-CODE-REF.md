@@ -42,3 +42,6 @@ User type field must be submitted using one of the following integers: 1(HUMAN),
 
 **ER:14**
 Insufficient transaction balance. Check that your transaction value is equal to or greater than the cost of the method you are trying to call. Also ensure you are calling within the correct assetClass.
+
+**ER:15**
+cannot decrement more than counter value
