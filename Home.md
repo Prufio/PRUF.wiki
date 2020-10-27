@@ -1,1 +1,1 @@
-Welcome to the Bulletproof wiki!
+Welcome to the PRüF wiki!
